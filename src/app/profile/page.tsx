@@ -47,7 +47,7 @@ export default function ProfilePage() {
 
               <div>
                 <label className="block text-sm font-medium text-zinc-700 dark:text-zinc-300 mb-2">
-                  User ID
+                  UserID
                 </label>
                 <input
                   type="text"
